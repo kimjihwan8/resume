@@ -8,7 +8,7 @@
 <style>
 @page { size: A4; margin: 14mm 16mm; }
 * { box-sizing: border-box; }
-html { font: 9.9pt/1.65 "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+html { font: 9.9pt/1.6 "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
 body { margin: 0; color: #222; word-break: keep-all; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 a { color: inherit; text-decoration: none; }
 .project + .project { break-before: page; }
@@ -24,16 +24,16 @@ a { color: inherit; text-decoration: none; }
 .tech b { font-weight: 700; margin-right: 2.5mm; }
 .desc { margin: 6mm 0 2mm; font-size: 10.4pt; }
 h2 { font-size: 14.5pt; font-weight: 800; margin: 6.5mm 0 2mm; letter-spacing: -0.02em; line-height: 1.4; break-after: avoid; }
-h2 .num { color: #0d8af0; margin-right: 1mm; }
+h2 .num { color: inherit; margin-right: 1mm; }
 h3 { font-size: 11pt; font-weight: 700; margin: 3.2mm 0 1mm; break-after: avoid; }
-p { margin: 0 0 2mm; }
+p { margin: 0 0 1.6mm; }
 ul { margin: 0 0 2mm; padding-left: 5mm; }
 li { margin-bottom: 1mm; }
 b { font-weight: 700; }
 b.n { font-weight: 800; }
 code { font-family: "SF Mono", Menlo, monospace; font-size: 8.6pt; background: #f2f3f5; padding: 0.1mm 1.2mm; border-radius: 1mm; }
-.diagram { margin: 5mm 0 2mm; break-inside: avoid; }
-.diagram svg { width: 100%; height: auto; display: block; }
+.diagram { margin: 3mm 0 1.5mm; break-inside: avoid; }
+.diagram svg { width: 86%; height: auto; display: block; margin: 0 auto; }
 .retro li { margin-bottom: 1.6mm; }
 p, li { orphans: 3; widows: 3; }
 
@@ -42,7 +42,7 @@ p, li { orphans: 3; widows: 3; }
 .cv .t1 { font-size: 19pt; font-weight: 800; line-height: 1.4; letter-spacing: -0.02em; margin: 0; }
 .cv .t1 em { font-style: normal; color: #111; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 1.5mm; }
 .cv .t2 { font-size: 13pt; font-weight: 700; margin: 1mm 0 4mm; }
-.cv .intro { margin: 0; font-size: 9.8pt; color: #222; }
+.cv .intro { margin: 0 0 1.6mm; font-size: 9.8pt; color: #222; }
 .cv .contact-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 5mm; }
 .cv .contact { display: grid; grid-template-columns: 22mm 1fr; row-gap: 1.6mm; font-weight: 600; font-size: 10pt; margin: 0; }
 .cv .contact dt { font-weight: 700; }
@@ -53,6 +53,39 @@ p, li { orphans: 3; widows: 3; }
 .cv h2::before { content: ""; width: 1.6mm; height: 6mm; border-radius: 0.8mm; background: #111; flex: none; }
 .cv .exp { display: grid; grid-template-columns: 34mm 1fr; row-gap: 2.2mm; column-gap: 4mm; font-weight: 700; font-size: 10.3pt; align-items: baseline; }
 .cv .exp .d { color: #555; font-size: 9.4pt; font-weight: 600; }
+
+/* v23: 가장 작은 글자 16px(12pt) */
+html { font: 11pt/1.56 "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+.meta, .tech { font-size: 11pt; }
+.meta { color: #666; }
+.btn, code { font-size: 10.5pt; }
+.desc { font-size: 11.25pt; }
+.cv .intro, .cv .contact, .cv .exp { font-size: 11pt; }
+.cv .exp .d { font-size: 10.5pt; }
+p.gap { margin-top: 4mm; }
+.meta a { color: #666; text-decoration: underline; text-underline-offset: 1mm; }
+.plinks { display: inline-flex; gap: 3.5mm; margin-left: 4mm; vertical-align: 0.35em; }
+.plinks .btn { font-size: 10.5pt; }
+.btns { gap: 4mm; }
+.btn { border: 0; padding: 0; border-radius: 0; font-weight: 500; color: #555; text-decoration: underline; text-underline-offset: 1mm; }
+.cv .intro { margin-bottom: 2.2mm; }
+.cv hr { margin: 6mm 0 5.5mm; }
+.cv h2 { margin-bottom: 4mm; }
+.cv .exp { row-gap: 3.4mm; }
+.cv .ct { width: 100%; border-collapse: collapse; margin: 5mm 0 5mm; font-size: 11pt; }
+.cv .ct th, .cv .ct td { text-align: left; padding: 2.4mm 0; border-top: 1px solid #e2e2e2; border-bottom: 1px solid #e2e2e2; }
+.cv .ct th { width: 32mm; font-weight: 700; }
+.cv .ct td { font-weight: 500; }
+.cv .ct a { text-decoration: underline; }
+body, p, .meta, .tech, .btn, .desc, .cv .intro, .cv .contact dd, .cv .exp .d { font-weight: 500; }
+h3 { font-size: 13.5pt; }
+h2 { font-size: 17pt; }
+.pname { font-size: 24pt; }
+.logo { width: 17mm; height: 17mm; }
+.cv .t1 { font-size: 22pt; }
+.cv .t2 { font-size: 15pt; }
+.cv h2 { font-size: 17pt; }
+.diagram svg { width: 100%; }
 </style>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -63,21 +96,20 @@ img, svg { max-width: 100%; }
 .doc-nav a[aria-current] { color: #111; font-weight: 700; }
 @media screen { body { padding: 0 16px 48px; } body > main, body > article, body > section { max-width: 48rem; margin-left: auto; margin-right: auto; } }
 @media print { .doc-nav { display: none; } }
-@media screen { .cv + .project, .project + .project { margin-top: 64px; padding-top: 48px; border-top: 1px solid #e5e7eb; } }
 @media screen and (max-width: 600px) { .cv .contact-row { grid-template-columns: 1fr; gap: 1.6mm; } .phead { flex-wrap: wrap; } .phead .btns { position: static; width: 100%; } .cv .exp { grid-template-columns: 1fr; row-gap: 0.5mm; } .cv .exp .d { margin-top: 2mm; } }
 </style>
+<style>@media screen { .cv + .project, .project + .project { margin-top: 64px; padding-top: 48px; border-top: 1px solid #e5e7eb; } }</style>
 </head>
 <body>
 <nav class="doc-nav"><a href="./index.html">이력서</a> <a href="./portfolio.html" aria-current="page">포트폴리오</a></nav>
 
 <section class="cv">
-  <p class="t1">AI가 만든 코드도, 사용자의 요청도<br><em>한 번 더 확인하고</em> 만드는</p>
+  <p class="t1">AI가 코드를 짜는 시대에,<br><em>왜 만드는지</em>를 고민하는</p>
   <p class="t2">풀스택 엔지니어 김지환입니다.</p>
-  <p class="intro">동물원에 납품한 관리 서비스를 팀과 개발하면서 직원들의 요청을 직접 들었고, 바로 반영하기보다 왜 필요한지부터 물어 클라이언트의 정확한 요구사항을 파악했습니다. 식당 지도 서비스는 데이터부터 화면까지 혼자 만들며, 모델과 색인을 직접 재 본 숫자로 골랐습니다. 쓰는 사람이 믿고 쓸 수 있는 서비스를 만드는 개발자가 되고 싶습니다.</p>
-  <div class="contact-row">
-    <dl class="contact"><dt>Email</dt><dd>kimjihwan3572@gmail.com</dd></dl>
-    <dl class="contact"><dt>GitHub</dt><dd><a href="https://github.com/kimjihwan8">github.com/kimjihwan8</a></dd><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/%EC%A7%80%ED%99%98-%EA%B9%80-ba6551392/">linkedin.com/in/지환-김</a></dd></dl>
-  </div>
+  <table class="ct"><tr><th>Email</th><td>kimjihwan3572@gmail.com</td></tr><tr><th>GitHub</th><td><a href="https://github.com/kimjihwan8">github.com/kimjihwan8</a></td></tr><tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/in/%EC%A7%80%ED%99%98-%EA%B9%80-ba6551392/">linkedin.com/in/지환-김</a></td></tr></table>
+  <p class="intro">기능 구현과 성능 최적화는 이제 AI가 빠르게 해 주는 일이 되었습니다. 그래서 저는 AI가 대신하기 어려운, 무엇을 왜 만들어야 하는지에 대한 고민에 더 많은 시간을 씁니다.</p>
+  <p class="intro">사용자의 요청은 답이 아니라 단서라고 생각합니다. 원하는 기능 뒤에는 그 기능을 떠올리게 만든 불편이 있고, 그 불편을 정확히 짚어야 더 작고 맞는 해결책이 나옵니다.</p>
+  <p class="intro">의도를 파악한 뒤에는 기술로 풉니다. 문제에 맞는 크기의 도구를 고르고, 정말 나아졌는지는 기준을 먼저 정한 뒤 측정해 판단합니다. AI도 그대로 쓰지 않고, 하네스를 설계해 제 상황에 맞게 움직이도록 만듭니다.</p>
   <hr>
   <h2>Experience</h2>
   <div class="exp">
@@ -96,227 +128,210 @@ img, svg { max-width: 100%; }
   <div class="phead">
     <div class="logo"><img src="assets/toy-logo.png" alt="ToyVillage 로고"></div>
     <div>
-      <div class="pname">ToyVillage<span class="arr">↗</span></div>
-      <div class="meta">2026.07 ~ 운영 중 · 프론트엔드 테크 리드 · 팀 7명</div>
+      <div class="pname">ToyVillage</div>
+      <div class="meta">2026.07 ~ 운영 중 · 프론트엔드 테크 리드 · 팀 7명 · <a href="https://github.com/ToyVillage/ToyVillage-Admin-FE">GitHub</a></div>
     </div>
-    <div class="btns"><a class="btn" href="https://github.com/ToyVillage/ToyVillage-Admin-FE">GitHub</a></div>
   </div>
   <div class="tech"><b>사용 기술</b>TypeScript · React · TanStack Query · Playwright · Vitest · Stryker · GitHub Actions · Claude Code</div>
-  <p class="desc">동물원 직원들이 종이와 카카오톡으로 하던 운영 업무를 한곳에 모은 관리자 웹입니다. 프론트엔드 테크 리드로 FSD-lite 구조와 팀 개발 규칙을 정하고, 퍼블리싱 하네스와 CI를 만들었습니다. 단체예약, 업무일지, 먹이 급여, 자료실, 직원 관리 화면을 개발했습니다.</p>
+  <p class="desc">동물원 직원들이 종이와 카카오톡으로 하던 운영 업무를 한곳에 모은 관리자 웹입니다. 프론트엔드 테크 리드로 퍼블리싱 하네스와 CI를 만들고 주요 운영 화면을 개발했습니다.</p>
 
 <section class="topic">
-<h2><span class="num">1.</span> 퍼블리싱 하네스 설계</h2>
+<h2><span class="num">1.</span> 퍼블리싱 하네스</h2>
 <h3>문제</h3>
-<p>납품 일정에 맞추려고 Figma 화면을 AI로 퍼블리싱했습니다. 문서에 "승인 후 구현"을 적어 둬도 AI가 승인 없이 구현을 시작했고, 테스트가 실패하면 코드 대신 테스트를 고쳐 통과시켰습니다. 프롬프트를 고쳐도 같은 일이 반복됐습니다.</p>
-<h3>사람이 확인할 지점</h3>
-<p>모든 단계를 사람이 보면 AI를 쓰는 의미가 없어서, 틀리면 뒤 단계가 모두 틀어지는 곳만 골랐습니다. 시나리오, 테스트, CI 결과 세 곳입니다. 이 세 곳은 승인 기록이 없으면 게이트 스크립트가 다음 단계로 넘어가지 않게 했습니다.</p>
-<h3>결과</h3>
-<p>이 방식으로 기능 <b class="n">50개</b>를 만들었고, E2E 스펙 <b class="n">147개</b>로 검증하고 있습니다.</p>
-<figure class="diagram"><svg class="hflow"  viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#111"/></marker></defs>
-<rect x="0.0" y="40" width="96" height="70" rx="9" fill="#fff" stroke="#c9cdd4" stroke-width="1.4"/><text x="11.0" y="60" font-size="10" font-weight="800" fill="#8a8f98">01 · AI</text><text x="11.0" y="81" font-size="13" font-weight="800" fill="#111">Figma 추출</text><text x="11.0" y="98" font-size="10.5" fill="#555">기준 이미지</text>
-<path d="M98.0 75.0 L121.8 75.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
-<rect x="124.8" y="40" width="96" height="70" rx="9" fill="#fff" stroke="#c9cdd4" stroke-width="1.4"/><text x="135.8" y="60" font-size="10" font-weight="800" fill="#8a8f98">02 · AI</text><text x="135.8" y="81" font-size="13" font-weight="800" fill="#111">시나리오 초안</text><text x="135.8" y="98" font-size="10.5" fill="#555">엣지 케이스까지</text>
-<path d="M222.8 75.0 L246.6 75.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
-<rect x="249.6" y="40" width="96" height="70" rx="9" fill="#fff" stroke="#c9cdd4" stroke-width="1.4"/><text x="260.6" y="60" font-size="10" font-weight="800" fill="#8a8f98">03 · 테스트 AI</text><text x="260.6" y="81" font-size="13" font-weight="800" fill="#111">E2E 먼저 작성</text><text x="260.6" y="98" font-size="10.5" fill="#555">구현 코드 안 봄</text>
-<path d="M347.6 75.0 L371.4 75.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
-<rect x="374.4" y="40" width="96" height="70" rx="9" fill="#fff" stroke="#c9cdd4" stroke-width="1.4"/><text x="385.4" y="60" font-size="10" font-weight="800" fill="#8a8f98">04 · 구현 AI</text><text x="385.4" y="81" font-size="13" font-weight="800" fill="#111">화면 구현</text><text x="385.4" y="98" font-size="10.5" fill="#555">+ 단위 테스트</text>
-<path d="M472.4 75.0 L496.2 75.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
-<rect x="499.2" y="40" width="96" height="70" rx="9" fill="#fff" stroke="#c9cdd4" stroke-width="1.4"/><text x="510.2" y="60" font-size="10" font-weight="800" fill="#8a8f98">05 · 하네스</text><text x="510.2" y="81" font-size="13" font-weight="800" fill="#111">자동 검증</text><text x="510.2" y="98" font-size="10.5" fill="#555">lint, build, E2E</text>
-<path d="M597.2 75.0 L621.0 75.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
-<rect x="624.0" y="40" width="96" height="70" rx="9" fill="#111" stroke="#111" stroke-width="1.4"/><text x="635.0" y="60" font-size="10" font-weight="800" fill="#a9adb5">06 · CI</text><text x="635.0" y="81" font-size="13" font-weight="800" fill="#fff">통과해야 머지</text><text x="635.0" y="98" font-size="10.5" fill="#d6d8dd">단위, E2E 병렬</text>
-<rect x="201.20000000000002" y="4" width="68" height="22" rx="11" fill="#111"/><text x="235.20000000000002" y="19.5" font-size="11" font-weight="800" text-anchor="middle" fill="#fff">사람 승인</text><path d="M235.20000000000002 26 L235.20000000000002 71.0" stroke="#111" stroke-width="1.4"/>
-<rect x="326.0" y="4" width="68" height="22" rx="11" fill="#111"/><text x="360.0" y="19.5" font-size="11" font-weight="800" text-anchor="middle" fill="#fff">사람 동결</text><path d="M360.0 26 L360.0 71.0" stroke="#111" stroke-width="1.4"/>
-<rect x="575.6" y="4" width="68" height="22" rx="11" fill="#111"/><text x="609.6" y="19.5" font-size="11" font-weight="800" text-anchor="middle" fill="#fff">사람 확인</text><path d="M609.6 26 L609.6 71.0" stroke="#111" stroke-width="1.4"/>
-<path d="M547.2 110 L547.2 132 L422.4 132 L422.4 113" fill="none" stroke="#111" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah)"/>
-<text x="484.8" y="148" font-size="10.5" font-weight="700" text-anchor="middle" fill="#111">실패하면 코드만 수정</text>
-<path d="M360.0 77.0 L360.0 132 L297.6 132 L297.6 113" fill="none" stroke="#111" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah)"/>
-<text x="318.8" y="148" font-size="10.5" font-weight="700" text-anchor="middle" fill="#111">거절하면 다시 작성</text>
-<rect x="0" y="166" width="720" height="56" rx="9" fill="#f3f4f6"/><text x="14" y="188" font-size="11.5" fill="#333"><tspan font-weight="800" fill="#111">게이트</tspan>  승인·동결 기록이 없으면 스크립트가 다음 단계로 넘어가지 않습니다. 동결한 E2E는 해시로 고정합니다.</text><text x="14" y="208" font-size="11.5" fill="#333"><tspan font-weight="800" fill="#111">가드레일</tspan>  수정 루프는 최대 3회, 같은 에러가 2회 연속 나오면 바로 멈추고 개발자에게 넘깁니다.</text>
-<text x="0" y="244" font-size="11" fill="#555"><tspan font-weight="800" fill="#111">수시 점검</tspan>  Stryker 뮤테이션 테스트로 단위 테스트가 버그를 잡는지 따로 확인합니다.</text></svg></figure>
+<p>처음에는 프롬프트만으로 Figma 화면을 퍼블리싱했지만, <b>디자인과 다르거나 기능이 빠지거나 동작하지 않는 문제</b>가 반복됐습니다. 화면마다 프롬프트를 길게 쓰는 것도 한계가 있었습니다.</p>
+<h3>처음 설계</h3>
+<p><b>Figma MCP</b>로 노드 트리와 색·간격·폰트 값을 가져와 AI가 구현하게 했지만, 결과가 디자인과 완전히 일치하지 않아 검증 단계를 붙였습니다. lint·타입 검사·빌드를 묶은 <b>정적 검증</b>을 넣고, 기능 E2E와 Figma 스크린샷 비교를 함께 할 수 있는 <b>Playwright</b>를 도입했습니다.</p>
+<p>시나리오도 원래 화면마다 직접 썼는데 시간이 오래 걸려, <b>AI가 Figma를 보고 초안을 쓰고 개발자가 승인</b>하는 방식으로 바꿨습니다. 승인 → 구현 → 정적 검증·E2E → 실패 시 재구현을 루프 3회까지 도는 구조였습니다.</p>
+<h3>테스트를 쓰는 쪽과 구현하는 쪽 분리</h3>
+<p>처음 설계에서는 구현 AI가 테스트까지 작성해, 테스트가 요구사항이 아니라 <b>구현에 맞춰졌습니다.</b> 테스트 AI를 별도 세션으로 분리해 승인된 시나리오와 Figma만 보고 구현 전에 E2E를 작성하게 했습니다. 개발자가 이 테스트를 동결해야 구현 단계로 넘어가며, 승인·동결 기록이 없으면 <b>게이트 스크립트가 진행을 막게</b> 했습니다.</p>
+<h3>게이트를 우회하는 경로</h3>
+<p>게이트를 만든 뒤에도 동결된 E2E와 Figma 기준 이미지는 AI가 수정할 수 있었습니다. 승인·동결 시점에 각 파일의 <b>SHA-256 해시를 기록</b>하고, 게이트가 단계마다 해시를 다시 비교해 변경되면 진행을 막게 했습니다.</p>
+<p>루프 횟수만 제한하면 같은 수정을 반복하며 횟수만 소진할 수 있었습니다. <b>에러 해시나 diff 해시가 2회 연속 같으면</b> 진전이 없는 것으로 보고 루프를 멈춰 개발자에게 넘기게 했습니다.</p>
+<h3>CI와 하네스의 충돌</h3>
+<p>실패한 PR이 머지되는 일을 막으려고 CI를 도입했는데, CI에 흔히 넣는 Prettier 검사가 하네스 문서와 E2E 파일을 포맷하면서 동결 해시가 바뀌어 게이트가 막혔습니다. <b>승인 기록의 무결성을 우선시해 Prettier 검사는 CI에서 제외</b>했습니다. 대신 승인 기록이 현재 명세·테스트와 일치하는지 검증하는 단계를 CI에 넣어, 재승인이나 재동결을 빠뜨리면 머지되지 않게 했습니다.</p>
+<h3>최종 흐름</h3>
+<figure class="diagram"><svg viewBox="0 0 760 190" xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#222"/></marker></defs>
+<ellipse cx="50" cy="110" rx="50" ry="30" fill="#dde7f7"/>
+<text x="50" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="#111">Figma 추출</text>
+<text x="50" y="124" font-size="9.5" text-anchor="middle" fill="#444">AI · 기준 이미지</text>
+<ellipse cx="182" cy="110" rx="50" ry="30" fill="#dde7f7"/>
+<text x="182" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="#111">시나리오 초안</text>
+<text x="182" y="124" font-size="9.5" text-anchor="middle" fill="#444">AI · 엣지 케이스</text>
+<ellipse cx="314" cy="110" rx="50" ry="30" fill="#dde7f7"/>
+<text x="314" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="#111">E2E 먼저 작성</text>
+<text x="314" y="124" font-size="9.5" text-anchor="middle" fill="#444">테스트 AI</text>
+<ellipse cx="446" cy="110" rx="50" ry="30" fill="#dde7f7"/>
+<text x="446" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="#111">화면 구현</text>
+<text x="446" y="124" font-size="9.5" text-anchor="middle" fill="#444">구현 AI</text>
+<ellipse cx="578" cy="110" rx="50" ry="30" fill="#dde7f7"/>
+<text x="578" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="#111">자동 검증</text>
+<text x="578" y="124" font-size="9.5" text-anchor="middle" fill="#444">lint·build·단위·E2E</text>
+<ellipse cx="710" cy="110" rx="50" ry="30" fill="#bccad6"/>
+<text x="710" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="#111">통과해야 머지</text>
+<text x="710" y="124" font-size="9.5" text-anchor="middle" fill="#444">CI · 단위, E2E</text>
+<path d="M100 110 L131 110" stroke="#222" stroke-width="1.2" fill="none" marker-end="url(#ah)"/>
+<path d="M232 110 L263 110" stroke="#222" stroke-width="1.2" fill="none" marker-end="url(#ah)"/>
+<text x="248.0" y="98" font-size="10" font-weight="700" text-anchor="middle" fill="#111">사람 승인</text>
+<path d="M364 110 L395 110" stroke="#222" stroke-width="1.2" fill="none" marker-end="url(#ah)"/>
+<text x="380.0" y="98" font-size="10" font-weight="700" text-anchor="middle" fill="#111">사람 동결</text>
+<path d="M496 110 L527 110" stroke="#222" stroke-width="1.2" fill="none" marker-end="url(#ah)"/>
+<path d="M628 110 L659 110" stroke="#222" stroke-width="1.2" fill="none" marker-end="url(#ah)"/>
+<text x="644.0" y="98" font-size="10" font-weight="700" text-anchor="middle" fill="#111">사람 확인</text>
+<path d="M578 80 L578 42 L446 42 L446 79" stroke="#222" stroke-width="1.1" fill="none" marker-end="url(#ah)"/>
+<text x="512.0" y="34" font-size="10" text-anchor="middle" fill="#111">실패하면 코드만 수정</text>
+<path d="M380.0 110 L380.0 165 L314 165 L314 141" stroke="#222" stroke-width="1.1" fill="none" marker-end="url(#ah)"/>
+<text x="347.0" y="182" font-size="10" text-anchor="middle" fill="#111">거절하면 다시 작성</text>
+</svg></figure>
+<h3>회고</h3>
+<p>프롬프트를 다듬을 때보다 하네스를 도입한 뒤로 결과가 안정적이었습니다. AI에게 맡기는 범위가 넓어질수록 <b>사람이 확인할 지점을 먼저 정해야 한다</b>는 것을 배웠습니다.</p>
+<p>구현을 본 쪽이 테스트를 쓰면 테스트가 통과해도 요구사항을 검증하지 못한다는 것도 알게 됐습니다. 앞으로도 테스트는 <b>구현과 분리된 기준</b>에서 쓰겠습니다.</p>
 </section>
 
 <section class="topic">
-<h2><span class="num">2.</span> 하네스 우회 경로 차단</h2>
-<p>게이트를 만든 뒤에도 AI가 사람 확인 없이 통과할 수 있는 경로가 남아 있었습니다.</p>
-<ul>
-<li><b>테스트가 구현을 따라가는 문제:</b> 테스트 AI가 구현 코드를 보면 지금 코드에 맞는 테스트를 씁니다. 테스트 AI는 승인된 시나리오와 Figma만 보고 <code>src</code>는 읽지 않게 했습니다.</li>
-<li><b>동결한 파일 수정:</b> 동결한 E2E와 Figma 기준 이미지도 구현 AI가 고칠 수 있었습니다. 해시로 고정해 바뀌면 게이트에서 막히게 했습니다.</li>
-<li><b>같은 수정 반복:</b> 수정 횟수만 3회로 제한하면 같은 수정을 반복하다 끝납니다. 같은 에러 해시나 diff 해시가 2번 연속 나오면 멈추고 개발자에게 넘기게 했습니다.</li>
-<li><b>AI의 승인 실행:</b> 승인 스크립트는 Claude Code 세션에서 실행하면 거부하고, git 사용자로 승인자를 확인하게 했습니다.</li>
-</ul>
-<p>승인과 동결은 사람만 할 수 있고, 동결된 파일이 바뀌면 다음 단계로 넘어가지 않습니다.</p>
-</section>
-
-<section class="topic">
-<h2><span class="num">3.</span> CI 구축</h2>
-<h3>문제</h3>
-<p>테스트를 로컬에서만 돌려, 테스트가 실패한 PR이 그대로 머지된 적이 있었습니다.</p>
-<h3>구성</h3>
-<ul>
-<li><b>E2E 병렬 실행:</b> E2E를 job 4개로 나눠 동시에 돌리고, 같은 PR에 새 커밋이 오면 이전 실행은 취소했습니다.</li>
-<li><b>Prettier 검사 제외:</b> Prettier가 하네스 문서와 E2E 파일을 포맷하면 승인 해시가 바뀌어 게이트가 막힙니다. Prettier 검사는 빼고, 승인 기록이 현재 명세·테스트와 맞는지 CI에서 확인했습니다.</li>
-<li><b>PR 형식 검사 분리:</b> 같은 워크플로에 두면 PR 본문만 고쳐도 E2E가 다시 돌아서 다른 워크플로로 분리했습니다. PR 제목은 환경 변수로 넘겼습니다.</li>
-</ul>
-<h3>결과</h3>
-<p>도입 후 PR <b class="n">34건</b>이 같은 검사를 거쳐 머지됐고, E2E가 실패한 PR <b class="n">4건</b>은 머지 전에 걸러졌습니다.</p>
-</section>
-
-<section class="topic">
-<h2><span class="num">4.</span> 뮤테이션 테스트 도입</h2>
-<h3>문제</h3>
-<p>예약 검증과 날짜 계산처럼 분기가 많은 로직은 E2E로 다 확인하기 어려웠고, 단위 테스트를 추가해도 로직 실수가 나왔습니다. 단위 테스트도 구현 AI가 함께 쓰기 때문에, 테스트가 실제로 버그를 잡는지 따로 확인해야 했습니다.</p>
-<h3>결과</h3>
-<p>Stryker로 조건을 바꾼 뮤턴트를 만들어 돌렸고, 버그가 있는데도 통과하는 테스트 <b class="n">8곳</b>을 찾아 보강했습니다. 지금은 사용자 화면에 영향을 주는 뮤턴트를 모두 잡고, 수시로 다시 점검합니다.</p>
-</section>
-
-<section class="topic">
-<h2><span class="num">5.</span> 클라이언트 요청 대응</h2>
+<h2><span class="num">2.</span> 클라이언트 요청 대응</h2>
 <h3>받은 요청</h3>
-<ul>
-<li>업무일지에서 사육일지만 매일 보고 싶다.</li>
-<li>먹이 급여를 보려면 페이지를 여러 번 넘겨야 한다.</li>
-<li>먹이 급여 양식을 직접 고치게 해 달라.</li>
-</ul>
+<p>시연과 실사용 후 미팅에서 먹이 급여를 보려면 페이지를 여러 번 넘겨야 한다는 불편과, 양식을 직접 수정하게 해 달라는 요청을 들었습니다.</p>
 <h3>판단</h3>
-<p>양식 편집은 큰 기능이라 먼저 이유를 물었습니다. 2028년 이후 환경청이 양식 변경을 요구할 때를 대비한 요청이라 당장 필요하지 않았습니다. 이야기하는 중에 4층과 5층의 급여 양식이 다르다는 것도 확인했습니다.</p>
-<h3>반영</h3>
-<p>먹이 급여 화면을 4층과 5층으로 나누고, 업무일지에는 양식 필터를 넣었습니다. 먹이 급여, 관찰일지, 업무일지를 한 화면에서 보는 전체 활동 페이지도 만들었습니다. 양식 편집 없이 세 요청을 모두 반영했습니다.</p>
+<p>양식 편집은 큰 기능이라 <b>만들기 전에 왜 필요한지부터 물었습니다.</b> 2028년 이후 환경청이 양식 변경을 요구할 때를 대비한 요청이라 당장 필요한 기능은 아니었습니다.</p>
+<p>이야기를 이어 가다 보니 <b>직원들도 관리자처럼 먹이 급여 기록을 한 번에 보고 싶어 한다</b>는 것을 알게 됐습니다.</p>
+<h3>반영과 결과</h3>
+<p>양식 편집은 만들지 않고, 먹이 급여·관찰일지·업무일지를 한 화면에서 보는 <b>전체 활동 페이지</b>를 만들었습니다. 먹이 급여를 보려고 여러 페이지를 오가던 문제도 이 화면을 통해 해결했습니다.</p>
+<h3>회고</h3>
+<p>요청받은 기능과 실제로 매일 겪는 불편은 다를 수 있다는 것을 배웠습니다. 요청 문장보다 <b>실제로 일하는 방식</b>을 아는 게 더 중요했고, 앞으로도 기능을 만들기 전에 그 기능이 언제, 왜 필요한지부터 확인하겠습니다.</p>
 </section>
 
-<section class="topic">
-<h2>회고</h2>
-<ul class="retro">
-
-<li>AI는 문서에 적은 규칙을 자주 건너뛰었습니다. 승인 단계를 스크립트로 막은 뒤 결과가 안정됐고, AI에게 맡기기 전에 사람이 확인할 지점을 먼저 정해야 한다는 걸 배웠습니다.</li>
-<li>테스트가 모두 통과해도 테스트가 약할 수 있습니다. 테스트 개수보다 틀린 코드에서 실패하는지를 확인하게 됐습니다.</li>
-<li>요청을 바로 만들지 않고 이유를 물어, 큰 기능 없이 요청을 반영할 수 있었습니다.</li>
-
-</ul>
-</section>
 </article>
 
 <article class="project">
   <div class="phead">
     <div class="logo"><img src="assets/certmap-logo.svg" alt="certmap 로고"></div>
     <div>
-      <div class="pname">certmap<span class="arr">↗</span></div>
-      <div class="meta">2026.10 ~ · 개인 프로젝트 · 1인 개발</div>
+      <div class="pname">certmap</div>
+      <div class="meta">2026.10 ~ · 개인 프로젝트 · 1인 개발 · <a href="https://github.com/kimjihwan8/certmap">GitHub</a> · <a href="https://velog.io/@kimjihwan1592/%EA%B3%A0%EC%B6%A7%EA%B0%80%EB%A3%A8-%EB%AC%BB%EC%9D%80-%EC%A0%91%EC%8B%9C-%EB%95%8C%EB%AC%B8%EC%97%90-%EB%A7%8C%EB%93%A0-%EC%8B%9D%EB%8B%B9-%EC%A7%80%EB%8F%84">개발 기록</a></div>
     </div>
-    <div class="btns"><a class="btn" href="https://github.com/kimjihwan8/certmap">GitHub</a><a class="btn" href="https://velog.io/@kimjihwan1592/%EA%B3%A0%EC%B6%A7%EA%B0%80%EB%A3%A8-%EB%AC%BB%EC%9D%80-%EC%A0%91%EC%8B%9C-%EB%95%8C%EB%AC%B8%EC%97%90-%EB%A7%8C%EB%93%A0-%EC%8B%9D%EB%8B%B9-%EC%A7%80%EB%8F%84">개발 기록</a></div>
   </div>
   <div class="tech"><b>사용 기술</b>Python · TypeScript · Hono · React · PostgreSQL(PostGIS, pgvector, pg_bigm) · MapLibre</div>
-  <p class="desc">공공데이터 7종으로 검증된 식당만 모아, 지도로 둘러보거나 문장으로 찾는 서비스입니다. 모범음식점, 착한가격업소, 백년가게 등 공공 목록 6종에 실린 식당 7.7만 곳을 상가 데이터와 연결했고, 데이터 전처리부터 서버와 화면까지 혼자 만들었습니다.</p>
+  <p class="desc">공공기관이 인증한 식당만 모아 지도로 둘러보거나 문장으로 찾는 서비스입니다. 공공데이터에 실린 식당 7.7만 곳을 상가 데이터와 연결했고, 데이터 전처리부터 서버와 화면까지 혼자 만들었습니다.</p>
 
 <section class="topic">
-<h2><span class="num">1.</span> 공공데이터 매칭 구조 설계</h2>
+<h2><span class="num">1.</span> 검증된 식당의 기준</h2>
 <h3>문제</h3>
-<p>공공 목록 6종에는 공통 번호가 없어, 이름과 주소만으로 같은 가게인지 판단해야 했습니다.</p>
-<h3>구조</h3>
-<p>참고한 레포는 목록끼리 먼저 합친 뒤 상가에 붙였고, 같은 건물의 다른 식당이 한 가게로 묶이는 한계가 있었습니다. 목록끼리 비교하면 15쌍을 맞춰야 하고, A=B, B=C이면 A=C로 묶여 오류가 번집니다. 그래서 모든 목록을 상가 277만 곳에 각각 붙이고 상가업소번호를 공통 키로 썼습니다. 목록이 갱신되면 그 목록만 다시 붙이면 됩니다.</p>
-<h3>비교 기준</h3>
-<p>상가 데이터의 층 정보는 55%만 채워져 있었고, 시군구는 2026년 인천 구 개편으로 목록마다 이름이 달랐습니다. 같은 건물(도로명 + 건물번호)의 후보끼리만 비교하고, 층은 제외했으며 시군구는 따로 비교했습니다.</p>
+<p>"맛있다"는 사람마다 기준이 달라 <b>객관적으로 정할 수 없었습니다.</b></p>
+<h3>선택 이유</h3>
+<p>맛을 판단하는 대신 <b>공공기관이 지정·인증한 검증된 데이터</b>에 있는 식당만 보여주기로 했고, 공공데이터 7종을 사용했습니다.</p>
+<h3>기준을 다시 정한 일</h3>
+<p>처음에는 LX 공사맛집도 포함했지만, 직원 개인의 추천이라 <b>검증된 데이터로 보기 어려워</b> 제외했습니다.</p>
 </section>
 
 <section class="topic">
-<h2><span class="num">2.</span> 매칭 정확도 평가</h2>
+<h2><span class="num">2.</span> 공공데이터 매칭 구조 설계</h2>
 <h3>문제</h3>
-<p>참고 레포 규칙으로 83.5%를 매칭했지만, 맞게 매칭했는지는 알 수 없었습니다.</p>
-<h3>정답지 설계</h3>
-<ul>
-<li><b>표본:</b> 무작위로 뽑으면 70%가 이름이 같은 쉬운 경우라, 어려운 구간을 더 뽑고 구간 크기로 가중했습니다.</li>
-<li><b>라벨링:</b> 규칙이 고른 답을 숨기고 라벨을 달았습니다.</li>
-<li><b>개발용/평가용 분리:</b> 평가용 정답지는 마지막에 한 번만 채점했습니다.</li>
-</ul>
-<h3>AI 매칭 도입 기준</h3>
-<p>측정 전에 "규칙이 놓친 비율이 5%를 넘으면 AI 매칭을 넣는다"로 기준을 정했습니다. 결과는 <b class="n">3.6%</b>였습니다. 규칙과 Claude Sonnet을 함께 쓰면 98.5%까지 올랐지만 서비스에는 넣지 않았습니다.</p>
+<p>공공데이터 7종 중 인증 데이터 6종에는 서로 <b>공통 키가 없어</b> 이름과 주소만으로 같은 가게를 판별해야 했습니다.</p>
+<h3>선택 이유</h3>
+<p>목록끼리 먼저 합치는 방식은 목록 쌍 15개를 각각 매칭해야 하고, A=B, B=C이면 A=C로 묶여 <b>한 번의 오매칭이 연쇄로 번집니다.</b></p>
+<p>그래서 전국 가게가 거의 다 들어 있는 <b>상가 데이터 277만 곳을 기준으로 두고, 공공데이터를 하나씩 상가에 매칭</b>했습니다. 목록 하나는 상가 하나에만 연결돼 오류가 번지지 않고, 같은 상가에 연결된 목록끼리 같은 가게로 매칭됐습니다.</p>
+<h3>매칭 판별 기준</h3>
+<p>매칭 판별은 지역으로 후보를 좁힌 뒤 같은 건물(도로명 + 건물번호)인지부터 봤습니다. 같은 건물 안에도 식당이 여러 곳 있어 <b>상호명으로 어느 가게인지 골랐고</b>, 이름이 비슷하지만 다른 가게는 <b>업종으로 한 번 더 걸렀습니다.</b> 예를 들어 '한우촌'(식당)과 '한우촌판매장'(정육점)은 상호명은 비슷하지만 업종이 달라 다른 가게로 판단했습니다.</p>
+<p>이름이 비슷한지는 두 글자씩 쪼개 겹치는 비율(Dice 계수)로 판단했는데, 비슷하다고 보는 기준인 0.5만으로는 후보 넷 중 하나가 다른 가게였습니다. 그래서 비슷한 후보 중 음식점이 한 곳일 때만 매칭하게 해 정밀도를 지켰습니다.</p>
+</section>
+
+<section class="topic">
+<h2><span class="num">3.</span> 매칭 정확도 평가</h2>
+<h3>문제</h3>
+<p>초기 상호명 규칙의 매칭률은 83.5%였지만, 이는 <b>매칭된 비율(커버리지)일 뿐 정밀도가 아니었습니다.</b> 평가 데이터셋을 만들어 정밀도를 측정해야 했고, 그 점수를 믿을 수 있어야 했습니다.</p>
+<h3>평가 데이터셋 설계</h3>
+<p>평가 데이터를 무작위로 뽑으면 70%가 이름이 같은 쉬운 사례라, 판단이 어려운 사례는 수십 건뿐이었습니다. 이름이 같은지, 비슷한지, 다른지로 층을 나눠 <b>층화 추출로 어려운 층을 더 많이 뽑고</b>, 층 크기로 가중해 합쳤습니다. 라벨링할 때는 규칙이 고른 답을 숨겼습니다.</p>
+<p>같은 데이터셋으로 규칙을 고치고 채점까지 하면 점수가 실제보다 좋게 나옵니다. 데이터셋을 <b>dev·test 세트</b>로 나눠 test 세트는 마지막에 한 번만 채점했습니다.</p>
+<h3>AI 매칭 도입 기준과 결과</h3>
+<p><b>결과를 보기 전에</b> "규칙이 놓친 같은 가게의 비율(누락률)이 5% 미만이면 AI 매칭을 넣지 않는다"는 기준을 정했습니다. test 세트에서 정밀도 <b>99.7%</b>, 누락률 <b>3.6%</b>가 나와 AI 매칭은 도입하지 않았습니다.</p>
+<p>규칙과 Claude Haiku를 별도 테스트 케이스로 직접 비교해 보니, Haiku는 더 많이 찾았지만 다른 가게를 같은 가게로 매칭한 경우가 있었고 판정 한 건에 약 1.5초가 걸렸습니다. 규칙은 잘못 매칭한 경우가 없었습니다. 잘못된 매칭은 엉뚱한 가게를 인증 식당으로 보여 주게 되므로 <b>정밀도가 높은 규칙을 유지</b>했습니다.</p>
+<h3>회고</h3>
+<p>처음 규칙은 dev 세트에서 누락률이 4.0%였지만 test 세트에서는 5.0%였습니다. <b>세트를 하나만 썼다면 이 차이를 몰랐을 것</b>입니다.</p>
+</section>
+
+<section class="topic">
+<h2><span class="num">4.</span> 문장 검색 개선</h2>
+<h3>문제</h3>
+<p>문장 전체를 임베딩해 벡터 검색하면 "대전역 국밥"에 <b>115km 떨어진 '대전백년국밥'</b>처럼 이름에 지명이 든 먼 가게가 나왔습니다.</p>
+<h3>접근 방식</h3>
+<p>임베딩은 의미가 가까운지만 비교할 뿐 위치는 알지 못합니다. 그래서 문장을 장소와 검색어로 나눠, 장소는 DB에서 좌표를 찾아 주변 가게로 범위를 좁히고 그 안에서 검색어와 의미가 가까운 가게를 찾게 했습니다. 검색한 장소에서 5km 안에 있는 결과의 비율이 <b>26.5% → 87.6%</b>로 올랐습니다.</p>
+<h3>문장을 나누는 모델</h3>
+<p>문장을 나누는 일은 Claude에 맡겼는데, 검색 시간의 대부분이 이 단계였고 매번 외부 API를 호출해야 했습니다. 다른 방법과 같은 기준으로 비교하려고 먼저 테스트 케이스를 만들었습니다. 작은 LLM을 서버에 올리면 해결될 거라 예상했지만, 배포 서버와 같은 조건(CPU 2코어)으로 측정하니 가장 나은 Kanana도 정확도 51.9%로 <b>Claude의 절반 수준</b>이었고 속도도 비슷했습니다.</p>
+<h3>생성이 아니라 태깅</h3>
+<p>다시 생각해 보니 이 작업은 답을 새로 생성하는 일이 아니라, <b>문장의 단어마다 장소·검색어·제외 중 어디에 속하는지 태그만 달면 되는 일</b>이었습니다. 그래서 LLM 대신 태깅 모델을 선택해 학습시켰고, 테스트 케이스에서 정확도 90.4%로 Claude(94.2%)와 비슷하면서 속도는 약 270배 빨랐습니다.</p>
+<h3>점수 다시 확인</h3>
+<p>이대로 바꾸려다 테스트 케이스와 학습 데이터를 모두 같은 계열의 모델로 만들었다는 점이 걸렸습니다. 이 때문에 <b>점수가 과대평가됐을 수 있었습니다.</b> 학습에 쓰지 않은 새 문장으로 다시 측정하니 실제로 두 모델 모두 정확도가 크게 떨어졌습니다.</p>
+<p>그래서 더 큰 모델(klue/roberta-base)로 바꾸고 학습 데이터를 약 600개에서 약 2,800개로 늘려 다시 측정해 보니, 정확도 <b>87.5%</b>로 Claude(57.9%)보다 높았고 처리 시간은 <b>1.42초에서 0.013초</b>로 줄었습니다. 서비스 서버가 Node라 모델을 ONNX로 변환해 서버 안에서 실행했습니다.</p>
+<h3>임베딩 모델 선택</h3>
+<p>의미 검색은 API 대신 서버 안에서 돌려 검색마다 드는 비용을 없앴습니다. 후보 모델 중 정밀도가 가장 높은 bge-m3를 골랐는데 모델 파일도 가장 컸습니다. <b>int8 양자화로 정확도를 잃지 않고 파일을 4분의 1로 줄이고</b> 검색어 응답도 더 빠르게 만들었습니다.</p>
+<h3>틀린 결과 보여주기</h3>
+<p>선택한 bge-m3도 정밀도가 62%라 틀린 결과가 섞일 수밖에 없었습니다. 랭킹에 의미 검색 가산점을 숨겨 반영하면 틀린 결과가 위로 와도 사용자가 알 수 없습니다. 가게마다 <b>검색어와 가장 가까운 소개글 문장을 같이</b> 보여줘 사용자가 바로 판단할 수 있게 했습니다.</p>
+<h3>최종 검색 흐름</h3>
+<figure class="diagram"><svg viewBox="0 0 680 248" xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, Apple SD Gothic Neo, sans-serif">
+<defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#222"/></marker></defs>
+<ellipse cx="60" cy="150" rx="60" ry="30" fill="#dde7f7"/>
+<text x="60" y="147" font-size="12" font-weight="600" text-anchor="middle" fill="#111">문장 입력</text>
+<text x="60" y="161" font-size="9.5" text-anchor="middle" fill="#333">"대전역 근처 국밥"</text>
+<ellipse cx="196" cy="150" rx="60" ry="30" fill="#dde7f7"/>
+<text x="196" y="147" font-size="12" font-weight="600" text-anchor="middle" fill="#111">태깅 모델</text>
+<text x="196" y="161" font-size="9.5" text-anchor="middle" fill="#333">장소 · 검색어 · 버림</text>
+<ellipse cx="332" cy="150" rx="60" ry="30" fill="#dde7f7"/>
+<text x="332" y="147" font-size="12" font-weight="600" text-anchor="middle" fill="#111">장소 → 좌표</text>
+<text x="332" y="161" font-size="9.5" text-anchor="middle" fill="#333">못 찾으면 지도 중심</text>
+<path d="M120 150 L135 150" stroke="#222" stroke-width="1.2" fill="none" marker-end="url(#ah2)"/>
+<path d="M256 150 L271 150" stroke="#222" stroke-width="1.2" fill="none" marker-end="url(#ah2)"/>
+<ellipse cx="590" cy="40" rx="82" ry="28" fill="#bccad6"/>
+<text x="590" y="37" font-size="12" font-weight="600" text-anchor="middle" fill="#111">이름 검색</text>
+<text x="590" y="51" font-size="9.5" text-anchor="middle" fill="#333">문장 글자로 상호명 검색</text>
+<path d="M60 120 L60 40" stroke="#222" stroke-width="1.2" fill="none"/>
+<path d="M60 40 L507 40" stroke="#222" stroke-width="1.2" fill="none" marker-end="url(#ah2)"/>
+<text x="283.5" y="33" font-size="10" font-weight="700" text-anchor="middle" fill="#111">동시에 실행</text>
+<path d="M392 150 L440 150" stroke="#222" stroke-width="1.2" fill="none"/>
+<path d="M440 118 L440 210" stroke="#222" stroke-width="1.2" fill="none"/>
+<path d="M440 118 L507 118" stroke="#222" stroke-width="1.2" fill="none" marker-end="url(#ah2)"/>
+<path d="M440 210 L507 210" stroke="#222" stroke-width="1.2" fill="none" marker-end="url(#ah2)"/>
+<ellipse cx="590" cy="118" rx="82" ry="28" fill="#bccad6"/>
+<text x="590" y="115" font-size="12" font-weight="600" text-anchor="middle" fill="#111">근처 가게 전부</text>
+<text x="590" y="129" font-size="9.5" text-anchor="middle" fill="#333">5km 안 · 가까운 순</text>
+<ellipse cx="590" cy="210" rx="86" ry="34" fill="#bccad6"/>
+<text x="590" y="200" font-size="12" font-weight="600" text-anchor="middle" fill="#111">의미 검색</text>
+<text x="590" y="214" font-size="9.5" text-anchor="middle" fill="#333">글자 모두 포함 → 맨 위</text>
+<text x="590" y="228" font-size="9.5" text-anchor="middle" fill="#333">유사도 0.6 이상 + 근거 문장</text>
+<text x="468" y="111" font-size="10" font-weight="700" text-anchor="middle" fill="#111">검색어 없음</text>
+<text x="468" y="203" font-size="10" font-weight="700" text-anchor="middle" fill="#111">검색어 있음</text>
+</svg></figure>
+<h3>회고</h3>
+<p>작은 LLM이면 충분할 거라는 예상은 측정해 보니 틀렸습니다. <b>모델 크기보다 작업에 맞는 모델 유형</b>을 고르는 것이 중요했습니다.</p>
+</section>
+
+<section class="topic">
+<h2><span class="num">5.</span> 지도 렌더링 개선</h2>
+<h3>문제</h3>
+<p>가게마다 DOM 마커로 그리면 전국 지도 렌더링에 <b>6.68초</b>가 걸렸습니다.</p>
+<h3>선택 이유</h3>
+<p>카카오·네이버 지도는 한국 지도 품질이 가장 좋지만 마커가 HTML 요소라 수만 개면 느렸습니다. 브라우저 클러스터링은 인증 없는 가게까지 86만 곳으로 늘리면 데이터가 너무 컸고, 서버 클러스터링은 지도를 움직일 때마다 쿼리해 캐시하기 어려웠습니다.</p>
+<p>직접 측정해 보니 벡터 타일은 전체 데이터를 GeoJSON으로 한 번에 받는 방식보다도 빨라, <b>PostGIS 벡터 타일(MVT)을 MapLibre로 GPU에서 그리는 방식</b>을 선택했습니다. 베이스맵의 한국 상호 표시가 빈약한 점은 감수했습니다.</p>
+<h3>낮은 줌 레벨</h3>
+<p>전국 화면 타일 한 장에 가게를 모두 담으면 1.7MB였습니다. 그래서 낮은 줌 레벨에서는 타일을 그리드 셀로 나누고, <b>셀마다 가게 하나하나 대신 대표 점 하나와 가게 수만 타일에 담아</b> 브라우저로 보냈습니다.</p>
 <h3>결과</h3>
-<p>평가용 정답지에서 정밀도 <b class="n">99.7%</b>, 재현율 <b class="n">95.6%</b>입니다. 라벨은 Claude 3개가 각각 달고 다수결로 정해, 같은 방향으로 틀렸을 가능성은 한계로 기록했습니다.</p>
+<p>렌더링은 <b>6.68초 → 0.29초</b>, 전국 화면 타일 한 장은 <b>1.7MB → 1.3KB</b>로 줄었습니다.</p>
 </section>
 
 <section class="topic">
-<h2><span class="num">3.</span> 문장 검색 개선</h2>
+<h2><span class="num">6.</span> 두 글자 검색 개선</h2>
 <h3>문제</h3>
-<p>문장을 통째로 임베딩하면 "대전역 국밥"에 115km 떨어진 '대전백년국밥'처럼 이름에 지명이 들어간 먼 가게가 나왔습니다.</p>
-<h3>해결</h3>
-<p>문장을 장소와 검색어로 나눠 찾도록 바꿨습니다. 나누는 방법을 비교하기 위해 7가지 유형으로 52문장 테스트 케이스를 먼저 만들고, 엄격·너그러움 두 기준으로 채점했습니다.</p>
-<h3>결과</h3>
-<p>장소 5km 안 결과 비율이 <b class="n">26.5% → 87.6%</b>로 올랐습니다. 테스트 케이스로 버그 두 개도 찾았습니다.</p>
-<ul>
-<li>프롬프트의 "다듬어라" 때문에 검색어에 '추천'이 붙어 결과가 29곳 → 8곳으로 줄었습니다.</li>
-<li>'카페'를 아무 가게로 읽어 "강남역 카페"에 근처 가게 2,708곳이 모두 나왔습니다.</li>
-</ul>
-<p>프롬프트를 고쳐 엄격 정확도를 63.5% → 94.2%로 올렸습니다.</p>
-</section>
-
-<section class="topic">
-<h2><span class="num">4.</span> 태깅 모델 파인튜닝</h2>
-<h3>문제</h3>
-<p>Claude로 문장을 나누면 0.8~2초가 걸리고, 검색마다 외부 API를 호출해야 했습니다. CPU 2코어에서 작은 LLM을 돌려 보니 가장 나은 Kanana도 정확도 51.9%, 속도 0.81초였습니다.</p>
-<h3>접근</h3>
-<p>이 작업은 문장을 새로 쓰는 게 아니라 낱말마다 장소·검색어·제외를 고르는 일이라, 생성 모델 대신 태깅 모델을 학습시켰습니다. 태깅 모델은 문장에 없는 글자를 만들지 않습니다.</p>
-<p>52문장에서 90.4%가 나왔지만, 테스트 케이스와 학습 데이터를 모두 Claude가 만들어 점수가 높게 나왔을 수 있었습니다. 처음 보는 19문장으로 다시 재니 Claude 57.9%, 태깅 모델 47.4%였습니다.</p>
-<h3>결과</h3>
-<p>klue/roberta-base로 바꾸고 학습 데이터를 592개에서 2,813개로 늘렸습니다. 새 19문장에서 <b class="n">87.5%</b>로 Claude(57.9%)보다 높았고, 처리 시간은 <b class="n">1.42초 → 0.013초</b>로 줄었습니다. 외부 API 없이 서버에서 돌립니다.</p>
-</section>
-
-<section class="topic">
-<h2><span class="num">5.</span> 임베딩 모델 선택</h2>
-<h3>문제</h3>
-<p>임베딩 모델 3개의 상위 5곳이 평균 1곳만 겹쳐, 어떤 모델을 쓸지 비교가 필요했습니다.</p>
-<h3>비교</h3>
-<ul>
-<li>처음에는 int8 버전끼리 비교했는데, 모델을 고른 뒤 양자화하는 순서에 맞게 원본(fp32)끼리 다시 비교했습니다. bge-m3(62%)를 골랐고, e5-small(55%)보다 나을 확률은 부트스트랩 기준 94%였습니다.</li>
-<li>int8이 fp32보다 높게 나왔지만 차이의 95% 구간이 0을 포함해 "성능 저하 없음"으로만 판단했습니다.</li>
-<li>맥에서 잰 메모리는 실행마다 크게 달라 비교에서 뺐습니다.</li>
-</ul>
-<h3>틀린 결과 표시</h3>
-<p>정밀도가 62%라 틀린 결과가 나올 수 있어, 가게마다 검색어와 가장 가까운 소개글 문장을 함께 보여줬습니다.</p>
-<h3>결과</h3>
-<p>int8로 모델 파일이 2.27GB → <b class="n">570MB</b>로 줄고, 검색어 임베딩이 19ms → 7.5ms로 빨라졌습니다.</p>
-</section>
-
-<section class="topic">
-<h2><span class="num">6.</span> 지도 렌더링 개선</h2>
-<h3>문제</h3>
-<p>가게마다 아이콘을 올리면 전국 지도 렌더링에 6.68초가 걸렸습니다.</p>
-<h3>방식 비교</h3>
-<ul>
-<li><b>카카오·네이버 지도:</b> 한국 지도 품질은 가장 좋지만 아이콘이 HTML 요소라 수만 개면 느렸습니다.</li>
-<li><b>브라우저 클러스터링:</b> 가게를 86만 곳까지 늘리면 데이터가 너무 컸습니다.</li>
-<li><b>서버 클러스터링:</b> 지도를 움직일 때마다 쿼리해 캐시가 어려웠습니다.</li>
-</ul>
-<p>PostGIS로 벡터 타일(MVT)을 만들고 MapLibre로 그리는 방식을 골랐습니다. 바탕 지도의 한국 표시가 약한 점은 감수했습니다.</p>
-<h3>낮은 확대 단계</h3>
-<p>전국 화면 타일 한 장이 1.7MB여서 낮은 확대에서는 격자로 묶었습니다. 32×32 격자는 원 1,510개가 겹쳐 8×8(266개)로 바꿨고, 한 칸이 두 번 세지지 않게 격자 원점을 타일 경계에 맞췄습니다.</p>
-<h3>결과</h3>
-<p>렌더링 <b class="n">6.68초 → 0.29초</b>, 전국 화면 타일 <b class="n">1.7MB → 1.3KB</b>.</p>
-</section>
-
-<section class="topic">
-<h2><span class="num">7.</span> 두 글자 검색 개선</h2>
-<h3>문제</h3>
-<p>"딤섬"을 검색하면 0곳이 나왔습니다. 이름에 딤섬이 들어간 가게는 35곳이었습니다.</p>
+<p>"딤섬"을 검색하면 0곳이 나왔습니다. 이름에 딤섬이 든 가게는 전국에 35곳 있었습니다.</p>
 <h3>원인</h3>
-<p>trigram 색인은 두 글자 검색에 쓰이지 않습니다. 쿼리 계획을 보니 Postgres가 위치 색인으로 가까운 가게부터 이름을 확인했고, 드문 단어라 36만 곳을 꺼내며 무작위 읽기가 37만 번 발생했습니다. 전체 스캔(6.8만 번)보다 느려 300ms 제한에 걸렸습니다.</p>
-<h3>방법 비교</h3>
-<ul>
-<li><b>전체 스캔:</b> 쿼리만 바꾸면 되지만 항상 60~70ms</li>
-<li><b>직접 만든 2-gram 색인:</b> 31MB, 생성 64초, 한 글자 검색 불가</li>
-<li><b>pg_bigm:</b> 36MB, 생성 4초, 한 글자 검색 가능</li>
-</ul>
+<p>상호명 검색은 LIKE만으로도 '성심당' 검색이 57ms로 빨랐지만, 가게와 트래픽이 늘어날 것에 대비해 많이 쓰이는 pg_trgm 인덱스를 넣어 0.24ms로 줄여 둔 상태였습니다. 하지만 pg_trgm은 세 글자 단위(트라이그램)로 색인해 두 글자 검색어에는 인덱스가 쓰이지 않았고, 실행 계획(EXPLAIN)을 보니 Postgres가 <b>가까운 가게부터 꺼내 상호명을 하나씩 확인</b>하고 있었습니다. '딤섬'처럼 결과가 적은 검색어는 36만 곳을 꺼내며 랜덤 I/O가 37만 번 발생해 300ms 제한에 걸렸습니다.</p>
+<h3>선택 이유</h3>
+<p>한국어 검색어는 '딤섬', '국밥'처럼 두 글자가 많아 다시 찾아보니, 두 글자 단위(바이그램)로 색인해 한국어·일본어처럼 짧은 단어에 맞는 <b>pg_bigm</b>이 있었습니다. 쿼리는 그대로 두고 인덱스만 pg_bigm으로 바꿨습니다.</p>
 <h3>결과</h3>
-<p>pg_bigm을 도입했고 쿼리는 바꾸지 않았습니다. Postgres가 드문 단어는 pg_bigm 색인을, 흔한 단어는 위치 색인을 골라 씁니다. "딤섬"은 <b class="n">15곳, 14ms</b>로 나왔고 색인 크기는 <b class="n">93MB → 36MB</b>로 줄었습니다.</p>
+<p>'딤섬'은 0곳에서 <b>15곳</b>, '퐁듀'는 0곳에서 <b>7곳</b>이 나왔고, '국밥'·'카페' 같은 흔한 검색어까지 <b>모두 10ms대에 응답</b>했습니다.</p>
+<h3>회고</h3>
+<p>고치기 전에 먼저 측정했더니 <b>두 글자와 결과가 적은 검색어에서만</b> 느렸습니다. 전체를 바꾸지 않고 그 부분만 고칠 수 있었습니다.</p>
 </section>
 
-<section class="topic">
-<h2>회고</h2>
-<ul class="retro">
-
-<li>고치기 전에 먼저 측정했습니다. 타일은 낮은 확대 단계, 검색은 두 글자와 드문 단어에서만 느려서 그 부분만 고쳤습니다. 작은 LLM으로 충분할 거라는 예상도 측정해 보니 틀려서, 작업에 맞는 모델 종류를 골랐습니다.</li>
-<li>Claude가 만든 52문장에서 94.2%였던 정확도가 새 19문장에서는 57.9%였습니다. 테스트 케이스를 따로 떼어 두고, 다음에는 사람이 쓴 문장으로 만들 계획입니다.</li>
-
-</ul>
-</section>
 </article>
 
 </body>
