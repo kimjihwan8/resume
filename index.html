@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>김지환 이력서</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Catamaran:wght@700;800&family=Noto+Sans+KR:wght@400;600;700&display=swap">
+<style>
+:root {
+  --ink: rgba(0, 0, 0, 0.8);
+  --rule: rgba(0, 0, 0, 0.12);
+  --heading-rule: rgba(0, 0, 0, 0.07);
+  --link: #4a5bd0;
+  --accent: #4a5bd0;
+  --highlight: #b7c0f2;
+  --font: "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+  --heading-font: "Catamaran", "Noto Sans KR", sans-serif;
+  --sub-font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --space-copy: 0.8125rem;
+  --space-sub: 1.625rem;
+  --space-section: 2.4375rem;
+  --indent: 2.03125rem;
+}
+@page { size: A4; margin: 12mm 16mm; }
+html { font: 93.75% / 1.625 var(--sub-font); }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: var(--font); line-height: 1.625; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.resume { word-break: keep-all; max-width: 44rem; margin: 0 auto; }
+
+h1, .section-title, .entry-title { font-family: var(--heading-font); line-height: 1.2; padding: 0 0 calc(-1px + 0.40625rem); color: inherit; }
+h1, .section-title { margin: var(--space-section) 0 1.21875rem; font-size: 2rem; font-weight: 800; }
+h1 em { font-style: normal; color: var(--accent); }
+header > p strong { font-weight: 700; color: #2f3fa6; }
+.highlight { position: relative; display: inline-block; }
+.highlight::after { content: ""; position: absolute; left: 0; right: calc(-0.1em - 6px); bottom: 2px; height: 2px; border-radius: 1px; background: var(--accent); opacity: 0.85; }
+header > h1 { margin-top: 0.5rem; }
+header > .details { margin-bottom: var(--space-sub); }
+
+.entry-title { display: inline-block; margin: 36px 0 14px; border-bottom: 1px solid var(--heading-rule); font-size: 1.51572rem; font-weight: 700; }
+.entry-title.no-border { border-bottom: 0; }
+.entry-title.no-border { color: var(--accent); }
+.entry-title.sys { font-family: var(--sub-font); }
+.section-title + .entry > .entry-title { margin-top: var(--space-copy); }
+.entry-title > a { text-decoration: none; color: var(--link); }
+.arrow { font-family: var(--font); font-size: 1rem; font-weight: 400; }
+
+.project-title, .detail-title { margin: var(--space-sub) 0 var(--space-copy); font-family: var(--sub-font); font-weight: 600; line-height: 1.1; }
+.project-title { font-size: 1.31951rem; }
+.detail-title { font-size: 1rem; margin-top: 1.21875rem; }
+.project + .project .project-title { margin-top: calc(2 * var(--space-sub)); }
+
+p { margin: 0 0 var(--space-copy); }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 0.15em; }
+
+.details { width: 100%; margin: 0 0 var(--space-copy); border-collapse: collapse; }
+.details th, .details td { padding: var(--space-copy) 1.08333rem calc(-1px + var(--space-copy)); text-align: left; border-bottom: 1px solid var(--rule); font-feature-settings: "tnum"; }
+.details th { font-weight: 600; white-space: nowrap; width: 1%; }
+.details :is(th, td):first-child { padding-left: 0; }
+.details :is(th, td):last-child { padding-right: 0; }
+
+.highlight { position: relative; }
+
+ul { margin: 0 0 6px var(--indent); padding: 0; }
+li { margin-bottom: 2px; }
+.entry-title + ul { margin-top: 0; }
+.project > ul > li { margin-bottom: 0.5em; text-wrap: pretty; }
+header > p, .project > p { text-wrap: pretty; }
+
+.tech-stack { margin-left: 0; list-style: none; }
+.tech-stack > li { display: inline-block; margin-bottom: 0; white-space: nowrap; }
+.tech-stack > li:not(:last-child)::after { content: " ·"; }
+
+.footer { margin-top: 4.0625rem; text-align: center; }
+
+@media print {
+  h1, h2, h3, h4, h5 { break-after: avoid; }
+  h2, h3, h4, h5 { break-inside: avoid; }
+  .entry-title + .details, .entry-title + ul { break-before: avoid; }
+  .project > p { break-after: avoid; }
+  .project > p, .details { break-inside: avoid; }
+  .project-detail { break-before: avoid; }
+  .project > ul > li:last-child { break-after: avoid; }
+  .details, .project-detail, li { break-inside: avoid; }
+  #qualifications { break-inside: avoid; }
+  p, li { orphans: 3; widows: 3; }
+}
+</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+img, svg { max-width: 100%; }
+.doc-nav { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; font-size: 14px; display: flex; gap: 14px; justify-content: center; padding: 14px 16px; border-bottom: 1px solid #e5e7eb; margin-bottom: 24px; }
+.doc-nav a { color: #555; text-decoration: none; }
+.doc-nav a[aria-current] { color: #111; font-weight: 700; }
+@media screen { body { padding: 0 16px 48px; } body > main, body > article, body > section { max-width: 48rem; margin-left: auto; margin-right: auto; } }
+@media print { .doc-nav { display: none; } }
+@media screen { .cv + .project, .project + .project { margin-top: 64px; padding-top: 48px; border-top: 1px solid #e5e7eb; } }
+@media screen and (max-width: 600px) { .cv .contact-row { grid-template-columns: 1fr; gap: 1.6mm; } .phead { flex-wrap: wrap; } .phead .btns { position: static; width: 100%; } .cv .exp { grid-template-columns: 1fr; row-gap: 0.5mm; } .cv .exp .d { margin-top: 2mm; } }
+</style>
+</head>
+<body>
+<nav class="doc-nav"><a href="./index.html" aria-current="page">이력서</a> <a href="./portfolio.html">포트폴리오</a> <a href="./cover-letter.html">자기소개서</a></nav>
+<main class="resume">
+
+<header>
+  <h1>AI가 코드를 짜는 시대에,<br><em>왜 만드는지</em>를 고민하는 김지환입니다.</h1>
+  <table class="details" aria-label="연락처">
+    <tbody>
+      <tr><th scope="row">GitHub</th><td><a href="https://github.com/kimjihwan8">https://github.com/<wbr>kimjihwan8</a></td></tr>
+      <tr><th scope="row">LinkedIn</th><td><a href="https://www.linkedin.com/in/%EC%A7%80%ED%99%98-%EA%B9%80-ba6551392/">https://linkedin.com/<wbr>in/<wbr>지환-김</a></td></tr>
+      <tr><th scope="row">E-mail</th><td>kimjihwan3572@<wbr>gmail.com</td></tr>
+    </tbody>
+  </table>
+  <p>기능 구현과 성능 최적화는 이제 AI가 빠르게 해 주는 일이 되었습니다. 그래서 저는 AI가 대신하기 어려운, <strong>무엇을 왜 만들어야 하는지에 대한 고민</strong>에 더 많은 시간을 씁니다.</p>
+  <p><strong>사용자의 요청은 답이 아니라 단서</strong>라고 생각합니다. 원하는 기능 뒤에는 그 기능을 떠올리게 만든 불편이 있고, 그 불편을 정확히 짚어야 더 작고 맞는 해결책이 나옵니다.</p>
+  <p>의도를 파악한 뒤에는 기술로 풉니다. 문제에 맞는 크기의 도구를 고르고, <strong>정말 나아졌는지는 기준을 먼저 정한 뒤 재 보고 판단</strong>합니다. AI도 그대로 쓰지 않고, <strong>하네스를 설계해 제 상황에 맞게 움직이도록</strong> 만듭니다.</p>
+</header>
+
+<section id="projects">
+  <h2 class="section-title"><span class="highlight">Projects</span></h2>
+
+  <article class="entry">
+    <h3 class="entry-title no-border">ToyVillage</h3>
+    <table class="details" aria-label="ToyVillage 정보">
+      <tbody>
+        <tr><th scope="row">기간</th><td>2026.07 ~ 현재</td></tr>
+        <tr><th scope="row">GitHub</th><td><a href="https://github.com/ToyVillage/ToyVillage-Admin-FE">https://github.com/<wbr>ToyVillage/<wbr>ToyVillage-Admin-FE</a></td></tr>
+        <tr><th scope="row">역할</th><td>프론트엔드 테크 리드</td></tr>
+        <tr><th scope="row">팀 구성</th><td>7명</td></tr>
+      </tbody>
+    </table>
+
+    <section class="project">
+      <h4 class="project-title">동물원 관리자 웹</h4>
+      <p>동물원 직원들이 종이와 카카오톡으로 하던 운영 업무를 한곳에 모은 관리자 웹. 동물원 납품 후 운영 중.</p>
+      <ul>
+        <li>FSD-lite 구조와 팀 개발 규칙을 정하고 예약, 업무일지, 먹이 급여 등 주요 화면 개발.</li>
+        <li>양식 편집 기능 요청을 받고 이유를 먼저 물어, 큰 편집 기능 없이 층별 화면 분리로 해결.</li>
+      </ul>
+      <section class="project-detail">
+        <h5 class="detail-title">Tech Stack</h5>
+        <ul class="tech-stack">
+          <li>TypeScript</li><li>React</li><li>TanStack Query</li><li>Zustand</li><li>Emotion</li><li>FSD-lite</li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="project">
+      <h4 class="project-title">AI 퍼블리싱 하네스와 CI</h4>
+      <p>Figma 화면을 AI로 구현할 때 사람이 확인한 테스트를 통과해야만 완료되도록 만든 개발 절차.</p>
+      <ul>
+        <li>AI가 승인 없이 구현하지 못하도록 시나리오 승인과 테스트 동결 게이트를 둔 퍼블리싱 하네스 설계. 이 방식으로 기능 50개 개발.</li>
+        <li>테스트를 쓰는 AI가 구현 코드를 읽지 않게 하고, 동결한 E2E와 기준 이미지는 해시로 변경 여부 확인.</li>
+        <li>E2E를 4개 job으로 병렬 실행하고 통과해야 머지되도록 CI를 구성해, 실패한 PR 4건을 머지 전에 차단.</li>
+        <li>Stryker 뮤테이션 테스트로 버그가 있어도 통과하던 테스트 8곳을 찾아 보강.</li>
+      </ul>
+      <section class="project-detail">
+        <h5 class="detail-title">Tech Stack</h5>
+        <ul class="tech-stack">
+          <li>Claude Code</li><li>Figma MCP</li><li>Playwright</li><li>Vitest</li><li>Stryker</li><li>GitHub Actions</li>
+        </ul>
+      </section>
+    </section>
+  </article>
+
+  <article class="entry">
+    <h3 class="entry-title no-border">certmap</h3>
+    <table class="details" aria-label="certmap 정보">
+      <tbody>
+        <tr><th scope="row">기간</th><td>2026.10 ~ 현재</td></tr>
+        <tr><th scope="row">GitHub</th><td><a href="https://github.com/kimjihwan8/certmap">https://github.com/<wbr>kimjihwan8/<wbr>certmap</a></td></tr>
+        <tr><th scope="row">개발 기록</th><td><a href="https://velog.io/@kimjihwan1592/%EA%B3%A0%EC%B6%A7%EA%B0%80%EB%A3%A8-%EB%AC%BB%EC%9D%80-%EC%A0%91%EC%8B%9C-%EB%95%8C%EB%AC%B8%EC%97%90-%EB%A7%8C%EB%93%A0-%EC%8B%9D%EB%8B%B9-%EC%A7%80%EB%8F%84">velog · 고춧가루 묻은 접시 때문에 만든 식당 지도</a></td></tr>
+        <tr><th scope="row">팀 구성</th><td>1명</td></tr>
+      </tbody>
+    </table>
+
+    <section class="project">
+      <h4 class="project-title">검증된 식당 지도</h4>
+      <p>공공데이터 7종으로 검증된 식당만 모아, 지도로 둘러보거나 문장으로 찾는 서비스.</p>
+      <ul>
+        <li>공통 번호가 없는 공공 목록 6종을 상가 277만 곳에 규칙으로 매칭. 정밀도 99.7%.</li>
+        <li>문장에서 장소와 검색어를 나눠 찾도록 바꿔, 장소 5km 안 결과 비율을 26.5%에서 87.6%로 개선.</li>
+        <li>문장 나누기를 Claude 호출 대신 직접 파인튜닝한 태깅 모델로 처리해 1.42초에서 0.013초로 단축.</li>
+        <li>PostGIS 벡터 타일과 MapLibre로 지도를 바꿔 전국 지도 렌더링을 6.68초에서 0.29초로 단축.</li>
+        <li>pg_bigm을 도입해 결과가 0곳이던 "딤섬" 같은 두 글자 검색을 15곳, 14ms로 개선.</li>
+      </ul>
+      <section class="project-detail">
+        <h5 class="detail-title">Tech Stack</h5>
+        <ul class="tech-stack">
+          <li>Python</li><li>TypeScript</li><li>Hono</li><li>React</li><li>PostgreSQL</li><li>PostGIS</li><li>pgvector</li><li>pg_bigm</li><li>MapLibre</li>
+        </ul>
+      </section>
+    </section>
+  </article>
+</section>
+
+<section id="awards">
+  <h2 class="section-title"><span class="highlight">Awards</span></h2>
+  <article class="entry">
+    <h3 class="entry-title sys">2026 빛가람 AI·ICT 경진대회 고등부 우수상 (한전KDN)</h3>
+    <ul>
+      <li>2026.11</li>
+      <li>송전선로 입지 협의 서비스 '이음선'을 2인 팀으로 기획, 디자인, 개발했습니다.</li>
+    </ul>
+  </article>
+</section>
+
+<section id="education">
+  <h2 class="section-title"><span class="highlight">Education</span></h2>
+  <article class="entry">
+    <h3 class="entry-title">대덕소프트웨어<wbr>마이스터고등학교</h3>
+    <ul>
+      <li>소프트웨어개발과</li>
+      <li>2025.03 ~ 2028.02 졸업 예정</li>
+    </ul>
+  </article>
+</section>
+
+<section id="qualifications">
+  <h2 class="section-title"><span class="highlight">Qualifications</span></h2>
+  <article class="entry">
+    <h3 class="entry-title">SQL 개발자(SQLD)</h3>
+    <ul><li>2026.12</li></ul>
+  </article>
+</section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>김지환 자기소개서</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root {
+  --ink: #33363d;
+  --muted: #7a7e87;
+  --rule: rgba(0, 0, 0, 0.1);
+  --accent: #4a5bd0;
+  --strong: #2f3fa6;
+  --font: "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+}
+@page { size: A4; margin: 14mm 19mm; }
+html { font: 93.75% / 1.68 var(--font); }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: var(--font); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.doc { word-break: keep-all; max-width: 42rem; margin: 0 auto; }
+
+header { padding-bottom: 1.1rem; margin-bottom: 0.4rem; border-bottom: 1px solid var(--rule); }
+h1 { font-size: 1.9rem; font-weight: 700; letter-spacing: -0.02em; margin: 0; color: #15171c; line-height: 1.3; }
+.who { color: var(--muted); font-size: 0.95rem; margin: 0.3rem 0 0; }
+
+section { margin-top: 1.45rem; }
+.section-title { font-size: 1.55rem; font-weight: 700; letter-spacing: -0.01em; color: #15171c; margin: 0 0 0.4rem; line-height: 1.4; }
+h3 { font-size: 1.05rem; font-weight: 700; color: #15171c; margin: 0 0 0.6rem; line-height: 1.5; }
+/* B */
+.hB .section-title { display: inline-block; position: relative; margin-bottom: 0.8rem; }
+.hB .section-title::after { content: ""; position: absolute; left: 0; right: calc(-0.1em - 6px); bottom: 2px; height: 2px; border-radius: 1px; background: var(--accent); opacity: 0.85; }
+p { margin: 0 0 0.7rem; text-wrap: pretty; }
+strong { font-weight: 700; color: var(--strong); }
+
+
+@media print {
+  .section-title, h3 { break-after: avoid; break-inside: avoid; }
+  p { orphans: 3; widows: 3; }
+}
+</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+img, svg { max-width: 100%; }
+.doc-nav { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; font-size: 14px; display: flex; gap: 14px; justify-content: center; padding: 14px 16px; border-bottom: 1px solid #e5e7eb; margin-bottom: 24px; }
+.doc-nav a { color: #555; text-decoration: none; }
+.doc-nav a[aria-current] { color: #111; font-weight: 700; }
+@media screen { body { padding: 0 16px 48px; } body > main, body > article, body > section { max-width: 48rem; margin-left: auto; margin-right: auto; } }
+@media print { .doc-nav { display: none; } }
+@media screen { .cv + .project, .project + .project { margin-top: 64px; padding-top: 48px; border-top: 1px solid #e5e7eb; } }
+@media screen and (max-width: 600px) { .cv .contact-row { grid-template-columns: 1fr; gap: 1.6mm; } .phead { flex-wrap: wrap; } .phead .btns { position: static; width: 100%; } .cv .exp { grid-template-columns: 1fr; row-gap: 0.5mm; } .cv .exp .d { margin-top: 2mm; } }
+</style>
+</head>
+<body>
+<nav class="doc-nav"><a href="./index.html">이력서</a> <a href="./portfolio.html">포트폴리오</a> <a href="./cover-letter.html" aria-current="page">자기소개서</a></nav>
+<main class="doc">
+
+<header>
+  <h1>자기소개서</h1>
+  <p class="who">김지환 · 대덕소프트웨어마이스터고등학교 소프트웨어개발과</p>
+</header>
+
+<section class="hB">
+  <h2 class="section-title">성장과정</h2>
+  <h3>만들기 전에, 불편이 어디서 오는지부터 봅니다</h3>
+  <p>기숙사 자치부 활동을 하면서 기숙사생들이 불편해하는 점을 옆에서 자주 들어 왔습니다. 그중 하나가 새벽 자습 신청 절차였습니다. 새벽 자습을 하는 학생이 늘면서 절차가 너무 복잡하고 오래 걸린다는 말이 많아졌습니다.</p>
+  <p>바로 기능을 만들기 전에 지금 신청 절차부터 봤습니다. 학생은 담당 선생님과 부장 선생님께 차례로 구두 허락을 받아야 했고, 부장 선생님은 매일 명단을 사감 선생님께 메시지로 보냈습니다. 사감 선생님은 그 명단을 다시 엑셀로 옮겨 정리했고, 중간에 신청이 빠지는 일도 있었습니다. 불편한 건 학생만이 아니었습니다.</p>
+  <p>그래서 동아리에서 만들던 기숙사 관리 서비스 DMS에 새벽 자습 신청 기능을 추가했습니다. 학생과 선생님 세 분의 입장을 하나씩 정리해 신청 흐름을 다시 짰습니다. 이제 학생은 앱에서 한 번만 신청하고, 승인되면 사감 선생님 화면에 명단이 바로 올라갑니다. 승인 여부는 FCM 알림으로 받게 해서, 확인하러 선생님을 찾아갈 일도 없앴습니다.</p>
+  <p>동물원에 납품한 관리 서비스 ToyVillage를 만들 때는 먹이 급여 양식을 직접 고치는 기능을 요청받았습니다. 바로 만들기 전에 이유를 물었더니, 2028년 이후 환경청이 양식을 바꾸라고 할 때를 대비한 것이라 당장 필요한 기능은 아니었습니다. 그래서 큰 편집 기능은 만들지 않고, 지금 필요한 기능에 집중했습니다.</p>
+  <p>두 경험을 거치며 <strong>사용자의 요청은 답이 아니라 단서</strong>라고 생각하게 됐습니다. 요청 뒤에 있는 이유를 먼저 확인하면, 정말 필요한 것만 정확하게 만들 수 있습니다.</p>
+</section>
+
+<section class="hB">
+  <h2 class="section-title">성격 및 장단점</h2>
+  <h3>쉽게 결론 내리지 않습니다</h3>
+  <p>제 장점은 끝까지 따져 보고 결정한다는 점입니다. 개인 프로젝트 certmap에서 검색 문장을 장소와 검색어로 나누는 일을 Claude에 맡겼는데 너무 느렸습니다. 더 빠른 모델을 찾다가, 이 일이 어떤 일인지부터 다시 봤고, <strong>글을 새로 쓰는 게 아니라 문장에서 글자를 골라내는 일</strong>이라는 걸 알았습니다. 그래서 태깅 모델을 직접 학습시켰고, 테스트 케이스에서 Claude와 비슷한 정확도가 나왔습니다.</p>
+  <p>여기서 태깅 모델로 바꾸면 끝날 것 같았지만, 테스트 케이스가 학습 데이터와 비슷한 문장이라 처음 보는 문장에서도 잘할지는 알 수 없었습니다. 처음 보는 문장으로 테스트 케이스를 새로 만들어 다시 재 보니 정확도가 크게 떨어졌고, 더 큰 모델로 다시 학습시켜 Claude보다 더 정확하고 약 100배 빠른 모델을 만들었습니다.</p>
+  <p>단점은 고민과 설계가 너무 길어진다는 점입니다. 개인 프로젝트를 할 때 기획만 오래 붙잡고 있다가 개발을 시작하기까지 한참 걸린 적이 많았습니다. 기획과 설계를 꼼꼼히 하는 것도 중요하지만, 그 기간이 길어지면 직접 만들어 보며 알 수 있는 것들을 그만큼 늦게 알게 됩니다. 그래서 지금은 시작 전에 확인할 것을 세 가지로 정해 둡니다. 풀 수 있는 문제인지, 목표가 무엇인지, 데이터가 유효한지입니다. 이 세 가지가 확인되면 나머지는 만들면서 고칩니다.</p>
+</section>
+
+<section class="hB">
+  <h2 class="section-title">학창시절</h2>
+  <h3>기능보다 갈등이 생기는 지점을 먼저 봤습니다</h3>
+  <p>2인 팀에서 기획, 디자인, 개발, QA를 맡아 송전선로 입지 협의 서비스 「이음선」을 만들었습니다. 송전선로 위치를 정하는 과정에서 주민과 담당자 사이에 갈등이 많이 생긴다는 걸 알고 이 주제로 정했습니다.</p>
+  <p>기능부터 정하지 않고, 입지 협의가 어떤 순서로 진행되고 어디서 부딪히는지 자료를 찾아 먼저 정리했습니다. 그다음 사용자를 둘로 나눴습니다. 주민은 주소만 넣으면 우리 집 기준의 영향과 3D 경관을 보고 의견을 남길 수 있고, 담당자는 노선 대안을 비교하고 모인 의견을 분석할 수 있습니다.</p>
+  <p>설계 중에 <strong>주민에게 노선별 비교 화면을 보여 주면 "우리 동네 말고 저쪽으로" 하는 다툼이 생길 수 있다</strong>고 판단했습니다. 그래서 그 화면은 뺐습니다. 이렇게 만든 「이음선」으로 2026 빛가람 AI·ICT 경진대회 고등부 우수상을 받았습니다.</p>
+</section>
+
+<section class="hB">
+  <h2 class="section-title">지원동기 및 입사 후 포부</h2>
+  <h3>AI가 코드를 짜는 시대에, 왜 만드는지를 고민하겠습니다</h3>
+  <p>기능 구현과 성능 최적화는 이제 AI가 빠르게 해 줍니다. 그래서 저는 사용자가 실제로 원하는 게 무엇인지 찾고, 그걸 맞는 기술로 푸는 데 시간을 쓰고 싶습니다. 실제 사용자를 가까이에서 계속 만나는 환경에서 이 일을 더 많이 배울 수 있다고 생각해 지원했습니다.</p>
+  <p>입사하면 먼저 기존 코드와 팀이 일하는 방식을 익히겠습니다. 기능을 맡으면 쓰는 사람이 어디서 막히는지부터 보고, 만든 다음에는 미리 정한 기준으로 정말 나아졌는지 재겠습니다. ToyVillage에서는 AI가 정해진 절차 안에서 일하도록 하네스를 만들어 팀 상황에 맞게 썼고, 그 방식으로 기능 50개를 만들었습니다. 입사 후에도 AI 도구를 팀에 맞게 쓰는 방법을 함께 만들고 문서로 남기겠습니다.</p>
+  <p>나중에는 사용자의 불편을 먼저 찾아 기능을 제안하고, 기획부터 출시 후 검증까지 맡는 개발자가 되고 싶습니다.</p>
+</section>
+
+</main>
+</body>
+</html>
